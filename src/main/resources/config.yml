@@ -1,0 +1,141 @@
+# Custom Mining Plugin Configuration
+
+# XP values per block type
+xp-values:
+  # Basic blocks
+  STONE: 1
+  COBBLESTONE: 1
+  DEEPSLATE: 2
+  COBBLED_DEEPSLATE: 2
+  ANDESITE: 1
+  DIORITE: 1
+  GRANITE: 1
+  TUFF: 1
+  
+  # Coal tier
+  COAL_ORE: 5
+  DEEPSLATE_COAL_ORE: 6
+  
+  # Copper tier
+  COPPER_ORE: 7
+  DEEPSLATE_COPPER_ORE: 8
+  
+  # Iron tier
+  IRON_ORE: 10
+  DEEPSLATE_IRON_ORE: 12
+  
+  # Gold tier
+  GOLD_ORE: 15
+  DEEPSLATE_GOLD_ORE: 18
+  NETHER_GOLD_ORE: 15
+  
+  # Lapis tier
+  LAPIS_ORE: 12
+  DEEPSLATE_LAPIS_ORE: 14
+  
+  # Redstone tier
+  REDSTONE_ORE: 20
+  DEEPSLATE_REDSTONE_ORE: 25
+  
+  # Diamond tier
+  DIAMOND_ORE: 50
+  DEEPSLATE_DIAMOND_ORE: 60
+  
+  # Emerald tier
+  EMERALD_ORE: 75
+  DEEPSLATE_EMERALD_ORE: 90
+  
+  # Nether ores
+  NETHER_QUARTZ_ORE: 8
+  
+  # Ancient Debris
+  ANCIENT_DEBRIS: 150
+  
+  # Other valuable blocks
+  OBSIDIAN: 5
+  CRYING_OBSIDIAN: 8
+  
+# Mining level requirements for blocks
+level-requirements:
+  # Level 1 - Basic mining (starter blocks)
+  STONE: 1
+  COBBLESTONE: 1
+  DIRT: 1
+  GRASS_BLOCK: 1
+  GRAVEL: 1
+  SAND: 1
+  ANDESITE: 1
+  DIORITE: 1
+  GRANITE: 1
+  
+  # Level 5 - Deepslate
+  DEEPSLATE: 5
+  COBBLED_DEEPSLATE: 5
+  TUFF: 5
+  
+  # Level 10 - Coal
+  COAL_ORE: 10
+  DEEPSLATE_COAL_ORE: 10
+  
+  # Level 15 - Copper
+  COPPER_ORE: 15
+  DEEPSLATE_COPPER_ORE: 15
+  
+  # Level 25 - Iron
+  IRON_ORE: 25
+  DEEPSLATE_IRON_ORE: 25
+  
+  # Level 35 - Lapis
+  LAPIS_ORE: 35
+  DEEPSLATE_LAPIS_ORE: 35
+  
+  # Level 40 - Gold
+  GOLD_ORE: 40
+  DEEPSLATE_GOLD_ORE: 40
+  NETHER_GOLD_ORE: 40
+  
+  # Level 50 - Redstone
+  REDSTONE_ORE: 50
+  DEEPSLATE_REDSTONE_ORE: 50
+  
+  # Level 60 - Diamond
+  DIAMOND_ORE: 60
+  DEEPSLATE_DIAMOND_ORE: 60
+  
+  # Level 70 - Emerald
+  EMERALD_ORE: 70
+  DEEPSLATE_EMERALD_ORE: 70
+  
+  # Level 75 - Obsidian
+  OBSIDIAN: 75
+  CRYING_OBSIDIAN: 75
+  
+  # Level 80 - Nether Quartz
+  NETHER_QUARTZ_ORE: 80
+  
+  # Level 90 - Ancient Debris
+  ANCIENT_DEBRIS: 90
+
+# Messages
+messages:
+  level-up: "&6&lMINING LEVEL UP! &e%level%"
+  insufficient-level: "&cYou need Mining Level %required% to mine this block! (Current: %current%)"
+  check-level: "&6Mining Level: &e%level% &7(%xp%/%required_xp% XP)"
+  check-other: "&6%player%'s Mining Level: &e%level% &7(%xp%/%required_xp% XP)"
+  level-set: "&aSet %player%'s mining level to %level%"
+  xp-added: "&aAdded %amount% XP to %player%"
+  player-not-found: "&cPlayer not found!"
+  reset-success: "&aReset %player%'s mining level"
+
+# Level up settings
+levelup:
+  sound: true
+  sound-type: ENTITY_PLAYER_LEVELUP
+  particles: true
+  particle-type: VILLAGER_HAPPY
+  broadcast: false # Broadcast to all players when someone levels up
+
+# Actionbar settings
+actionbar:
+  enabled: true
+  show-xp-gain: true # Show +X XP in actionbar when mining

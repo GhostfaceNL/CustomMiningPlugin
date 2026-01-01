@@ -1,0 +1,23 @@
+name: CustomMining
+version: 1.0.0
+main: nl.custom.mining.CustomMining
+api-version: 1.20
+author: YourName
+description: Custom mining level system
+
+commands:
+  mininglevel:
+    description: Check your mining level
+    usage: /mininglevel [player]
+    aliases: [mlvl, ml]
+  
+  miningadmin:
+    description: Admin commands for mining levels
+    usage: /miningadmin <set|add|reset> <player> [amount]
+    permission: custommining.admin
+    aliases: [madmin]
+
+permissions:
+  custommining.admin:
+    description: Allows use of admin commands
+    default: op
